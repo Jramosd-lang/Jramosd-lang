@@ -55,20 +55,21 @@ Desarrollador Backend especializado en el ecosistema **.NET** con experiencia co
 
 > Sistema web para análisis de indicadores financieros y ranking de competitividad empresarial en tiempo real. Desplegado en producción con documentación técnica completa.
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/04fc8dce-4eff-484e-ae4f-eef2badf9988" alt="SIFTC - Portal de acceso" width="80%"/>
-  <p><sub>Portal de acceso — sistema restringido a personal autorizado</sub></p>
-</div>
-
 <table>
   <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/user-attachments/assets/04fc8dce-4eff-484e-ae4f-eef2badf9988" alt="SIFTC - Tablero de mercado" width="100%"/>
+      <p align="center"><sub>📊 Tablero de mercado en tiempo real — Índices generales, resumen del día, top alzas y bajas</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/9876c230-db05-4026-b368-53f7be90cead" alt="SIFTC - Tablero de mercado" width="100%"/>
-      <p align="center"><sub>Tablero de mercado con índice general y rankings en tiempo real</sub></p>
+      <img src="https://github.com/user-attachments/assets/9876c230-db05-4026-b368-53f7be90cead" alt="SIFTC - Gráficas de índice competitivo" width="100%"/>
+      <p align="center"><sub>📈 Gráficas de índice competitivo por entidad y métricas por dimensión</sub></p>
     </td>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/0deaea33-81d0-4a8f-8d4a-ea7137b97096" alt="SIFTC - Gráficas financieras" width="100%"/>
-      <p align="center"><sub>Análisis de métricas financieras por dimensión: rentabilidad, liquidez, solvencia</sub></p>
+      <img src="https://github.com/user-attachments/assets/0deaea33-81d0-4a8f-8d4a-ea7137b97096" alt="SIFTC - Ranking" width="100%"/>
+      <p align="center"><sub>🏆 Ranking de competitividad empresarial</sub></p>
     </td>
   </tr>
 </table>
