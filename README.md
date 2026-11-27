@@ -55,14 +55,19 @@ Desarrollador Backend especializado en el ecosistema **.NET** con experiencia co
 
 > Sistema web para análisis de indicadores financieros y ranking de competitividad empresarial en tiempo real. Desplegado en producción con documentación técnica completa.
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/04fc8dce-4eff-484e-ae4f-eef2badf9988" alt="SIFTC - Portal de acceso" width="80%"/>
+  <p><sub>Portal de acceso — sistema restringido a personal autorizado</sub></p>
+</div>
+
 <table>
   <tr>
     <td width="50%">
-      <img src="REEMPLAZAR_CON_URL_DASHBOARD" alt="SIFTC - Tablero de mercado" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/9876c230-db05-4026-b368-53f7be90cead" alt="SIFTC - Tablero de mercado" width="100%"/>
       <p align="center"><sub>Tablero de mercado con índice general y rankings en tiempo real</sub></p>
     </td>
     <td width="50%">
-      <img src="REEMPLAZAR_CON_URL_GRAFICAS" alt="SIFTC - Gráficas financieras" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/0deaea33-81d0-4a8f-8d4a-ea7137b97096" alt="SIFTC - Gráficas financieras" width="100%"/>
       <p align="center"><sub>Análisis de métricas financieras por dimensión: rentabilidad, liquidez, solvencia</sub></p>
     </td>
   </tr>
